@@ -2,3 +2,4 @@ pandas
 requests
 lxml
 openpyxl
+beautifulsoup4
